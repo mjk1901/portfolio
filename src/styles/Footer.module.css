@@ -1,0 +1,17 @@
+.footer {
+  padding: 2rem 0;
+  background-color: #1f2937;
+  border-top: 1px solid #374151;
+  text-align: center;
+}
+
+.footer-text {
+  color: #9ca3af;
+  margin: 0;
+}
+
+.footer-subtext {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}

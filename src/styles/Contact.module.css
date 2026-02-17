@@ -1,0 +1,73 @@
+.contactContainer {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  text-align: center !important;
+  gap: 1.5rem !important;              /* ← REDUCED VERTICAL GAP */
+  max-width: 600px !important;
+  margin: 0 auto 2rem auto !important;  /* ← REDUCED BOTTOM MARGIN */
+  padding: 1rem !important;            /* ← REDUCED PADDING */
+}
+
+.contactTitle {
+  font-size: 2.25rem !important;
+  font-weight: 700 !important;
+  background: linear-gradient(135deg, #22d3ee, #a855f7) !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  margin: 0 !important;                /* ← NO EXTRA MARGIN */
+}
+
+.contactText {
+  font-size: 1.125rem !important;
+  color: #d1d5db !important;
+  line-height: 1.6 !important;
+  max-width: 500px !important;
+  margin: 0 !important;                /* ← NO EXTRA MARGIN */
+}
+
+.socialLinks {
+  display: flex !important;
+  gap: 3rem !important;                /* ← HORIZONTAL GAP */
+  justify-content: center !important;
+  flex-wrap: wrap !important;
+}
+
+.socialLink {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  color: #22d3ee !important;
+  text-decoration: none !important;
+  transition: all 0.3s ease !important;
+  padding: 0.75rem !important;
+}
+
+.socialLink:hover {
+  transform: translateY(-2px) !important;
+  color: #67e8f9 !important;
+}
+
+.socialIcon {
+  width: 2rem !important;
+  height: 2rem !important;
+}
+
+.socialLabel {
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  color: #d1d5db !important;
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+  .socialLinks {
+    gap: 2rem !important;
+  }
+  
+  .contactTitle {
+    font-size: 2rem !important;
+  }
+}

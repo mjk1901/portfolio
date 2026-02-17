@@ -1,0 +1,25 @@
+.title {
+  margin-bottom: 4rem;
+  text-align: center;
+}
+
+.projectsGrid {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 3rem !important;           /* ← BIG GAP BETWEEN CARDS */
+  max-width: 800px !important;
+  margin: 0 auto 6rem auto !important;
+}
+
+@media (min-width: 768px) {
+  .projectsGrid {
+    grid-template-columns: repeat(2, 1fr) !important;  /* ← 2 COLUMNS DESKTOP */
+    gap: 4rem !important;                              /* ← EVEN BIGGER GAP */
+  }
+}
+
+@media (min-width: 1024px) {
+  .projectsGrid {
+    gap: 5rem !important;                              /* ← MAX GAP */
+  }
+}
